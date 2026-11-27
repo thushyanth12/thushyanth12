@@ -95,26 +95,6 @@ A digital agency portfolio showcasing client work and services with a clean, pro
 
 ---
 
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=thushyanth12&theme=tokyo-night&hide_border=true)](https://github.com/thushyanth12)
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=thushyanth12&theme=tokyonight&row=2&column=3&no-frame=false&no-bg=false)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
 ## 👨‍💻 About Me
 
 I build **fast, beautiful web applications** that people actually want to use.
