@@ -4,7 +4,7 @@
 
 [![Status](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square)](https://github.com/thushyanth12)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/thushyanth-a)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail)](thushyanth12082006@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail)](mailto:thushyanth12082006@gmail.com)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=thushyanth12)
 
 </div>
@@ -71,7 +71,7 @@
 
 **Live:** [thesecretflorist.vercel.app](https://thesecretflorist.vercel.app)
 
-A luxury flower delivery platform with responsive UI, shopping cart, product customization, and WhatsApp integration. Real business, real orders.
+A luxury flower delivery platform with responsive UI, shopping cart, product customization, and WhatsApp integration.
 
 ---
 
@@ -80,7 +80,7 @@ A luxury flower delivery platform with responsive UI, shopping cart, product cus
 <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=thushyanth12&repo=JARVIS--my-personal-AI-assistant-&theme=tokyonight" />
 </a>
 
-Intelligent desktop assistant with voice commands, Groq LLM integration, specialist workspaces, and real-time chat. Full-stack: React + Python/Flask.
+An intelligent desktop assistant with voice commands, Groq LLM integration, specialist workspaces, and real-time chat.
 
 ---
 
@@ -89,7 +89,7 @@ Intelligent desktop assistant with voice commands, Groq LLM integration, special
 <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=thushyanth12&repo=NDH&theme=tokyonight" />
 </a>
 
-Digital agency portfolio showcasing client work and services. Clean, professional, conversion-focused.
+A digital agency portfolio showcasing client work and services with a clean, professional, conversion-focused design.
 
 </div>
 
@@ -99,7 +99,7 @@ Digital agency portfolio showcasing client work and services. Clean, professiona
 
 <div align="center">
 
-[![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=thushyanth12&theme=tokyo-night&bg_color=1f6feb&hide_border=false&hide_title=false)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=thushyanth12&theme=tokyo-night&hide_border=true)](https://github.com/thushyanth12)
 
 </div>
 
@@ -120,27 +120,27 @@ Digital agency portfolio showcasing client work and services. Clean, professiona
 I build **fast, beautiful web applications** that people actually want to use.
 
 - 🎓 **CS Engineering** @ MVIT, Pondicherry
-- 🚀 **Founder** of NDJ Agency (digital agency)
-- 💾 Shipping **production-grade e-commerce platforms** and **AI-powered tools**
-- 🔌 Passionate about connecting tech to **real business problems**
-- 📱 Obsessed with **responsive design** and **performance**
+- 🚀 **Founder** of NDH Agency (Ninja Design Hub)
+- 💾 Building **production-grade e-commerce platforms** and **AI-powered tools**
+- 🔌 Passionate about connecting technology to **real business problems**
+- 📱 Focused on **responsive design** and **performance**
 - 🌱 Currently learning **AI integration patterns** at scale
 
 ### What I Specialize In
 
-✅ **Full-Stack Web Development** — React, Node.js, Python  
-✅ **E-Commerce Platforms** — High-performance, conversion-focused  
-✅ **AI Integration** — LLM APIs, voice commands, intelligent features  
-✅ **Backend APIs** — Real-time integrations, WhatsApp, payment systems  
-✅ **Frontend Excellence** — Responsive design, CSS animations, accessibility  
+- ✅ **Full-Stack Web Development** — React, Node.js, Python
+- ✅ **E-Commerce Platforms** — High-performance and conversion-focused
+- ✅ **AI Integration** — LLM APIs, voice commands, and intelligent features
+- ✅ **Backend APIs** — Real-time integrations, WhatsApp, and payment systems
+- ✅ **Frontend Excellence** — Responsive design, CSS animations, and accessibility
 
 ---
 
 ## 💼 Open To
 
-✅ **Remote web development roles** — Full-time or contract  
-✅ **Freelance projects** — E-commerce, custom web apps, AI features  
-✅ **Collaboration** — Building something interesting? Let's talk  
+- ✅ **Remote web development roles** — Full-time or contract
+- ✅ **Freelance projects** — E-commerce, custom web apps, and AI features
+- ✅ **Collaboration** — Building something interesting? Let's talk
 
 ---
 
@@ -148,15 +148,12 @@ I build **fast, beautiful web applications** that people actually want to use.
 
 <div align="center">
 
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:your.email@example.com)
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/yourprofile)
-[<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" />](https://your-portfolio.com)
-[<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />](https://twitter.com/yourhandle)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thushyanth12082006@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thushyanth-a)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thushyanth12)
 
 **Email:** thushyanth12082006@gmail.com  
-**LinkedIn:** linkedin.com/in/thushyanth-a  
-
-Or just DM me on GitHub — I read everything.
+**LinkedIn:** linkedin.com/in/thushyanth-a
 
 </div>
 
@@ -164,7 +161,7 @@ Or just DM me on GitHub — I read everything.
 
 <div align="center">
 
-**Last updated:** August 2026
+**Last updated:** November 2026
 
 *Building the future, one commit at a time.* ⚡
 
